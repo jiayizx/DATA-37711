@@ -1,0 +1,23 @@
+n = 2675 units: 185 treated, 2490 control
+
+(c) ATT point estimates
+  plug-in  mean_treated[Q1 - Q0]     :     1086.9
+  plug-in variant mean_treated[Y - Q0]:      485.0
+  notebook AIPTW (double ML)          :     1172.5  95% CI [-366.6, 2711.6]
+  naive difference in means           :   -15204.8
+  propensity of treated units: median 0.709, share > 0.9: 0.09
+  bootstrap 20/200  (49s)
+  bootstrap 40/200  (99s)
+  bootstrap 60/200  (148s)
+  bootstrap 80/200  (197s)
+  bootstrap 100/200  (247s)
+  bootstrap 120/200  (296s)
+  bootstrap 140/200  (346s)
+  bootstrap 160/200  (396s)
+  bootstrap 180/200  (447s)
+  bootstrap 200/200  (498s)
+
+(d) Bootstrap (200 resamples) for plug-in ATT
+  95% percentile CI: [-279.0, 2800.5]   width 3079.6
+  bootstrap std. error: 771.3
+  notebook AIPTW CI width: 3078.2
